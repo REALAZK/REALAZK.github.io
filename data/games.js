@@ -8,7 +8,7 @@ window.ROBLOX_GAMES = {
       "creator": "Anime Arise by Horizon",
       "creatorType": "Group",
       "playing": 0,
-      "visits": 55765,
+      "visits": 55767,
       "favorites": 579,
       "maxPlayers": 12,
       "genre": "All",
