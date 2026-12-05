@@ -13,7 +13,7 @@ window.ROBLOX_GAMES = {
       "maxPlayers": 12,
       "genre": "All",
       "created": "2026-03-31T23:10:30.046Z",
-      "updated": "2026-12-04T03:51:37.708Z",
+      "updated": "2026-12-05T02:43:48.004Z",
       "upVotes": 589,
       "downVotes": 73,
       "icon": "assets/img/roblox/140472728510165-icon.png",
