@@ -31,7 +31,7 @@ window.ROBLOX_GAMES = {
       "creatorType": "Group",
       "playing": 0,
       "visits": 789172,
-      "favorites": 4774,
+      "favorites": 4773,
       "maxPlayers": 24,
       "genre": "All",
       "created": "2025-08-26T05:41:42.663Z",
