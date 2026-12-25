@@ -30,7 +30,7 @@ window.ROBLOX_GAMES = {
       "creator": "Kooku",
       "creatorType": "Group",
       "playing": 0,
-      "visits": 789172,
+      "visits": 789173,
       "favorites": 4773,
       "maxPlayers": 24,
       "genre": "All",
